@@ -8,7 +8,7 @@ Example:
 ```
 {
 "action": "move",
-"actuators: [
+"actuators": [
    {"id": 4, "speed": 50, "direction": "clockwise" }
    {"id": 2, "speed": 70, "direction": "counterclockwise" }
 ]}
