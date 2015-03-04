@@ -9,8 +9,9 @@ Example:
 {
 "action": "move",
 "actuators": [
-   {"id": 4, "speed": 50, "direction": "clockwise" }
-   {"id": 2, "speed": 70, "direction": "counterclockwise" }
+   {"id": 4, "speed": -50 }
+   {"id": 2, "speed": 70 }
 ]}
 ```
-**NB**: Speed is set in percentages (between 0 and 100)
+Speed is set in percentages (between -100 and 100)
+Minus speed is backwards.
