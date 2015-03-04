@@ -1,0 +1,16 @@
+Creating new car  
+`{"create": "car", "actuators": [12, 3, 29, 8]}`
+
+ID order: topLeft, topRight, bottomLeft, bottomRight.
+
+This command creates a car instance on the device and returns an id that can be used to access it.
+
+Return example:  
+`{"status": "success", "message": 4}`
+
+
+Moving the car:  
+`{"action": "moveCar", "speed": 40, "angle": 60 }`
+
+Speed: between -100 and 100 (minus is reverse)
+Angle: between -100 and 100 (minus is left, positive is right)
