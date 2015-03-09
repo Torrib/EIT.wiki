@@ -12,5 +12,5 @@ Return example:
 Moving the car:  
 `{"action": "moveCar", "id": 4, "speed": 40, "direction": 60 }`
 
-Speed: between -100 and 100 (minus is reverse)
+Speed: between -100 and 100 (minus is reverse)  
 Angle: between -100 and 100 (minus is left, positive is right)
