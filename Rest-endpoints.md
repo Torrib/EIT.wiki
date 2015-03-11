@@ -6,7 +6,7 @@ Example return
 
 ### Get device id  
 `/device/[device name]`  
-Example return
+Example return  
 `{"status": "success", "message": "4"}`
 
 ### Send POST messages to the device
