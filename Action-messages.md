@@ -4,6 +4,8 @@ The parameters are:
 * **actuators** - List of the actuators containing id and speed.
 
 Running actuators:
+To:  
+/device/[device id]/
 Example: 
 ```
 {
