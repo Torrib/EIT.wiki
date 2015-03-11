@@ -9,7 +9,7 @@ Example:
 {
 "action": "move",
 "actuators": [
-   {"id": 4, "speed": -50 }
+   {"id": 4, "speed": -50 },
    {"id": 2, "speed": 70 }
 ]}
 ```
