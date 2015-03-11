@@ -1,5 +1,5 @@
 Creating new car  
-`{"create": "car", "actuators": [12, 3, 29, 8]}`
+`{"action": "createCar", "actuators": [12, 3, 29, 8]}`
 
 ID order: topLeft, topRight, bottomLeft, bottomRight.
 
