@@ -1,5 +1,7 @@
 ### List of all device names
 `/devices/`
+Example return:
+`{"status": "success", "message": "{"devices": ["It44", "L33tHaxor"]}"}`
 
 
 ### Get device id  
