@@ -1,7 +1,7 @@
 Action messages are messages that will trigger something on the device and/or actuators.
 The parameters are:
 * **action** - Defines an action [Insert link to all the actions]
-* **actuators** - List of the actuators containing: id, speed and direction
+* **actuators** - List of the actuators containing id and speed.
 
 Running actuators:
 Example: 
