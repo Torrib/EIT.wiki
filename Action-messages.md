@@ -28,7 +28,8 @@ To get info about the actuators send:
 The return message will be on the form:
 ```
 {
-4 (id): {
+"status": "success",
+"message": {
 "id": 4,
 "goal_position": X,  
 "moving_speed": X, 
