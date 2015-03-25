@@ -1,3 +1,5 @@
+# Car
+
 Creating new car  
 `{"action": "createCar", "actuators": [12, 3, 29, 8]}`
 
@@ -10,7 +12,7 @@ Return example:
 
 
 Moving the car:  
-`{"action": "moveCar", "id": 4, "speed": 40, "direction": 60 }`
+`{"action": "move", "id": 4, "speed": 40, "direction": 60 }`
 
 Speed: between -100 and 100 (minus is reverse)  
 Direction: between -100 and 100 (minus is left, positive is right)
