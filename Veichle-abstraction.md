@@ -12,7 +12,7 @@ Return example:
 
 
 Moving the car:  
-`{"action": "move", "id": 4, "speed": 40, "direction": 60 }`
+`{"action": "moveDevice", "id": 4, "speed": 40, "direction": 60 }`
 
 Speed: between -100 and 100 (minus is reverse)  
 Direction: between -100 and 100 (minus is left, positive is right)
