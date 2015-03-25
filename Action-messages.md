@@ -28,7 +28,6 @@ To get info about the actuators send:
 The return message will be on the form:
 ```
 {
-"name": devicename,
 4 (id): {
 "id": 4,
 "goal_position": X,  
