@@ -1,9 +1,7 @@
 Action messages are messages that will trigger something on the device and/or actuators.
 
 ### Move actuators
-Moves a set of actuators  
-
-Example 
+Moves a set of actuators   
 ```
 {
 "action": "move",
@@ -16,6 +14,7 @@ Example
 
 ### Set actuator position  
 Sets the actuators to the given positions.  
+```
 {
 "action": "setPosition",
 "actuators": [
