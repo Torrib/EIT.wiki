@@ -12,7 +12,7 @@ Moves a set of actuators
 ```
 **Note:** Speed is a value between -100 and 100. -100 is max reverse and 100 is max speed.
 
-### Set actuator position  
+### Set actuator angle  
 Sets the actuators to the given positions.  
 ```
 {
@@ -23,3 +23,14 @@ Sets the actuators to the given positions.
 ]}
 ```
 **Note:** Max angle is 300
+
+### Set angle limit
+Sets the limit of where the actuator can move  
+```
+{
+"action": "setAngleLimit",
+"actuators": [
+   {"id": 4, "clockwise": 10, "counterclockwise": 30},
+   {"id": 2, "clockwise": 220, "counterclockwise": 240 }
+]}
+```
