@@ -6,7 +6,7 @@ Example return
 
 
 ### Get device id  
-`/device/[device name]`  
+`/devicename/[device name]`  
 
 Example return  
 `{"status": "success", "message": "4"}`
