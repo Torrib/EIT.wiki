@@ -19,6 +19,7 @@ Speed is set in percentages (between -100 and 100)
 Minus speed is backwards.
 
 To get info about the actuators send:
+,,,
 {
 "action":"info",
 "actuators":[
@@ -26,9 +27,10 @@ To get info about the actuators send:
    {"id": 2, ...}
 ]
 }
+,,,
 
 The return message will be on the form:
-
+,,,
 {
 4 (id): {
 "id": 4,
@@ -55,5 +57,6 @@ The return message will be on the form:
 "alarm_led": X,
 "alarm_shutdown": X},
 }
+,,,
 
 With one entry for each actuator requested (indexed by id).
