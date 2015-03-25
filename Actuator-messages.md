@@ -16,10 +16,10 @@ Moves a set of actuators
 Sets the actuators to the given positions.  
 ```
 {
-"action": "setPosition",
+"action": "setAngle",
 "actuators": [
-   {"id": 4, "position": 240 },
-   {"id": 2, "position": 20 }
+   {"id": 4, "angle": 240 },
+   {"id": 2, "angle": 20 }
 ]}
 ```
-**Note:** Max is 325
+**Note:** Max angle is 300
