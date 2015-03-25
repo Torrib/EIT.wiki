@@ -9,7 +9,7 @@ To:
 Example: 
 ```
 {
-"action": "move",
+"action": "moveCar",
 "speed": -50, 
 "direction": 0,
 }
