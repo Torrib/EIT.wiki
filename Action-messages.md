@@ -10,9 +10,8 @@ Example:
 ```
 {
 "action": "move",
-"actuators": [
-   {"id": 4, "speed": -50 },
-   {"id": 2, "speed": 70 }
+"speed": -50, 
+"direction": 0,
 ]}
 ```
 Speed is set in percentages (between -100 and 100)
