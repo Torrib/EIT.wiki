@@ -12,7 +12,7 @@ Example:
 "action": "move",
 "speed": -50, 
 "direction": 0,
-]}
+}
 ```
 Speed is set in percentages (between -100 and 100)
 Minus speed is backwards.
