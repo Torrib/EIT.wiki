@@ -21,16 +21,14 @@ To get info about the actuators send:
 ```
 {
 "action":"info",
-"actuators":[
-   {"id": 4, ...},
-   {"id": 2, ...}
-]
+"actuatorId": 4,
 }
 ```
 
 The return message will be on the form:
 ```
 {
+"name": devicename,
 4 (id): {
 "id": 4,
 "goal_position": X,  
