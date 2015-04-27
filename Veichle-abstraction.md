@@ -3,7 +3,7 @@
 Creating new car  
 `{"action": "createCar", "actuators": [12, 3, 29, 8]}`
 
-ID order: topLeft, topRight, bottomLeft, bottomRight.
+ID order: All right wheels first then all the left wheels.
 
 This command creates a car instance on the device and returns an id that can be used to access it.
 
